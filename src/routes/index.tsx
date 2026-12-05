@@ -76,11 +76,10 @@ import rdsCamp7 from "@/assets/rds-camp-07.jpg.asset.json";
 import rdsCamp8 from "@/assets/rds-camp-08.jpg.asset.json";
 import rdsCamp9 from "@/assets/rds-camp-09.jpg.asset.json";
 
-// TODO: replace with the academy's real profile links
 const socials = {
-  tiktok: "https://www.tiktok.com/",
-  instagram: "https://www.instagram.com/",
-  facebook: "https://www.facebook.com/",
+  tiktok: "https://www.tiktok.com/@_rk_ba_?_r=1&_t=ZS-9AxtAbnqf6V",
+  instagram: "https://www.instagram.com/_rk_ba_?rpxt=YWQ4ZHZ5NmMxMzZh&utm_source=qr",
+  facebook: "https://www.facebook.com/share/18PWyRSZWx/?mibextid=wwXIfr",
 };
 
 function TikTokIcon() {
